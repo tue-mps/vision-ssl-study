@@ -1,14 +1,12 @@
 # A Controlled Study of Self-Supervised Image and Video Pretraining under Limited Resources
 
-**ECCVW 2026** . **[[Arxiv]](https://arxiv.org/abs/2608.13183)** **[[📄 Paper]](https://arxiv.org/pdf/2608.13183)**
+**ECCVW 2026** · **[[Arxiv]](https://arxiv.org/abs/2608.13183)** **[[📄 Paper]](https://arxiv.org/pdf/2608.13183)**
 
-**by
-[Brunó B. Englert](https://scholar.google.com/citations?user=i0j8RdkAAAAJ&hl=en),
-[Gijs Dubbelman](https://scholar.google.nl/citations?user=wy57br8AAAAJ),**
+**[Brunó B. Englert](https://scholar.google.com/citations?user=i0j8RdkAAAAJ&hl=en), [Gijs Dubbelman](https://scholar.google.nl/citations?user=wy57br8AAAAJ)**
 
 Eindhoven University of Technology
 
-
+**Workshop:** **LIMIT: Representation Learning with Very Limited Resources**  
 
 ## Overview
 
