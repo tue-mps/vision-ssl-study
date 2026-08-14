@@ -1,14 +1,25 @@
 # A Controlled Study of Self-Supervised Image and Video Pretraining under Limited Resources
 
-- **Authors:** Brunó B. Englert, Gijs Dubbelman
-- **Affiliation:** Eindhoven University of Technology
-- **Publication:** ECCV 2026 Workshop Proceedings — *LIMIT: Representation Learning with Very Limited Resources*
-- **Code:** *Available shortly*
+**ECCVW 2026** . **[[Arxiv]](https://arxiv.org/abs/2608.13183)** **[[📄 Paper]](https://arxiv.org/pdf/2608.13183)**
+
+**by
+[Brunó B. Englert](https://scholar.google.com/citations?user=i0j8RdkAAAAJ&hl=en),
+[Gijs Dubbelman](https://scholar.google.nl/citations?user=wy57br8AAAAJ),**
+
+Eindhoven University of Technology
 
 
-## Abstract
-Visual foundation models are a cornerstone of image and video understanding but typically require large amounts of data and computation. The current scale required for pretraining visual foundation models may be unsustainable or unnecessary, and significant benefits arise when effective models can be obtained with fewer resources. To better understand how self-supervised learning (SSL) objectives behave under resource constraints, we conduct a controlled study of image and video SSL objectives under matched data, architecture, and compute budgets. We compare contrastive, reconstruction, feature-prediction, and diffusion objectives and evaluate both standalone and jointly trained image-video SSL formulations across a diverse set of image and video understanding tasks. Our results show that DINOv2-style pretraining consistently provides the strongest overall performance under limited resources. Furthermore, combining DINOv2 with video SSL objectives such as VideoMAE substantially improves image classification and segmentation performance, but degrades video tracking and camera-pose estimation performance, revealing an important tradeoff between semantic and geometric representation learning. These findings suggest that combining image and video SSL objectives can be beneficial in resource-limited settings, while highlighting the need for improved methods that better balance semantic, temporal, and geometric supervision.
 
+## Overview
+
+We present a controlled study of image and video self-supervised learning (SSL) for visual foundation models under limited resources. Using matched K700 data, a shared ViT-based architecture, input settings, and an 80k-update pretraining budget, we compare contrastive, reconstruction, feature-prediction, and diffusion objectives, including jointly trained image--video formulations.
+
+We evaluate the resulting frozen representations on image classification, semantic segmentation, monocular depth estimation, action recognition, tracking, and relative camera-pose estimation. DINOv2-style pretraining provides the strongest overall performance in this resource-constrained setting, while combining DINOv2 with VideoMAE improves semantic image and video understanding. These gains come with lower tracking and camera-pose performance, exposing a tradeoff between semantic and geometric representation learning and motivating more balanced resource-efficient SSL objectives.
+
+
+## Code
+
+*Available shortly*
 
 ## Citation
 ```
